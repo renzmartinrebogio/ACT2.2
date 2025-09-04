@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Cable - Prime Time Schedule</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        /* Main table styling - controlling appearance */
+        .schedule-table {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            border: 2px solid #2c3e50;
+        }
+        
+        /* Header styling */
+        .schedule-table th {
+            background-color: #34495e;
+            color: white;
+            padding: 12px 8px;
+            text-align: center;
+            font-weight: bold;
+            border: 1px solid #2c3e50;
+        }
+        
+        /* Time column styling */
+        .time-cell {
+            background-color: #ecf0f1;
+            font-weight: bold;
+            text-align: center;
+            padding: 8px;
+            border: 1px solid #2c3e50;
+            width: 80px;
+        }
+        
+        /* Regular program cells */
+        .program-cell {
+            padding: 8px;
+            text-align: center;
+            border: 1px solid #2c3e50;
+            vertical-align: middle;
+        }
+        
+        /* Different styling for different types of programs */
+        .drama {
+            background-color: #e8f5e8;
+            color: #27ae60;
+        }
+        
+        .comedy {
+            background-color: #fff3cd;
+            color: #856404;
+        }
+        
+        .news {
+            background-color: #d1ecf1;
+            color: #0c5460;
+        }
+        
+        .sports {
+            background-color: #f8d7da;
+            color: #721c24;
+        }
+        
+        .movie {
+            background-color: #e2e3e5;
+            color: #383d41;
+        }
+        
+        /* Nested table for program details */
+        .program-details {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        .program-details td {
+            padding: 2px 4px;
+            border: none;
+            font-size: 0.9em;
+        }
+        
+        .program-title {
+            font-weight: bold;
+        }
+        
+        .program-genre {
+            font-style: italic;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <h1>Home Cable - Prime Time Television Schedule</h1>
+    <p style="text-align: center; margin-bottom: 20px; color: #666;">
+        <strong>Monday through Friday | 7:00 PM - 10:00 PM</strong>
+    </p>
+    
+    <!-- Main Schedule Table -->
+    <table class="schedule-table">
+        <thead>
+            <tr>
+                <th>Time</th>
+                <th>Channel 2</th>
+                <th>Channel 5</th>
+                <th>Channel 8</th>
+                <th>Channel 11</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- 7:00 PM Row -->
+            <tr>
+                <td class="time-cell">7:00</td>
+                <td class="program-cell news">
+                    <!-- Nested table for program details -->
+                    <table class="program-details">
+                        <tr>
+                            <td class="program-title">Evening News</td>
+                        </tr>
+                        <tr>
+                            <td class="program-genre">Local News</td>
+                        </tr>
+                    </table>
+                </td>
+                <td class="program-cell comedy">
+                    <table class="program-details">
+                        <tr>
+                            <td class="program-title">Comedy Hour</td>
+                        </tr>
+                        <tr>
+                            <td class="program-genre">Sitcom</td>
+                        </tr>
+                    </table>
+                </td>
+                <!-- Movie spanning 2 hours (4 cells) -->
+                <td class="program-cell movie" rowspan="4">
+                    <table class="program-details">
+                        <tr>
+                            <td class="program-title">Friday Night Movie</td>
+                        </tr>
+                        <tr>
+                            <td class="program-genre">Action Drama</td>
+                        </tr>
+                        <tr>
+                            <td>"The Last Stand"</td>
+                        </tr>
+                        <tr>
+                            <td>(7:00 - 9:00 PM)</td>
+                        </tr>
+                    </table>
+                </td>
+                <td class="program-cell sports">
+                    <table class="program-details">
+                        <tr>
+                            <td class="program-title">Sports Tonight</td>
+                        </tr>
+                        <tr>
+                            <td class="program-genre">Sports News</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+            <!-- 7:30 PM Row -->
+            <tr>
+                <td class="time-cell">7:30</td>
+                <!-- News program spanning 1 hour (2 cells) -->
+                <td class="program-cell news" rowspan="2">
+                    <table class="program-details">
+                        <tr>
+                            <td class="program-title">World Report</td>
+                        </tr>
+                        <tr>
+                            <td class="program-genre">International News</td>
+                        </tr>
+                        <tr>
+                            <td>(7:30 - 8:30 PM)</td>
+                        </tr>
+                    </table>
+                </td>
+                <td class="program-cell comedy">
+                    <table class="program-details">
+                        <tr>
+                            <td class="program-title">Family Fun</td>
+                        </tr>
+                        <tr>
+                            <td class="program-genre">Family Comedy</td>
+                        </tr>
+                    </table>
+                </td>
+                <!-- Channel 8 still showing movie (rowspan continues) -->
+                <!-- Sports program spanning 1.5 hours (3 cells) -->
+                <td class="program-cell sports" rowspan="3">
+                    <table class="program-details">
+                        <tr>
+                            <td class="program-title">Monday Night Football</td>
+                        </tr>
+                        <tr>
+                            <td class="program-genre">NFL Game</td>
+                        </tr>
+                        <tr>
+                            <td>Lions vs. Packers</td>
+                        </tr>
+                        <tr>
+                            <td>(7:30 - 9:00 PM)</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+            <!-- 8:00 PM Row -->
+<tr>
+    <td class="time-cell">8:00</td>
+    <!-- Channel 2 still showing World Report (rowspan continues) -->
+    <td class="program-cell drama">
+        <table class="program-details">
+            <tr>
+                <td class="program-title">Special Presentation: "Medical Emergency"</td>
+            </tr>
+            <tr>
+                <td class="program-genre">Drama Special</td>
+            </tr>
+            <tr>
+                <td>(8:00 - 9:00 PM)</td>
+            </tr>
+        </table>
+    </td>
+    <!-- Channel 8 still showing movie (rowspan continues) -->
+    <!-- Channel 11 still showing football (rowspan continues) -->
+</tr>
+
+            
+            <!-- 8:30 PM Row -->
+            <tr>
+                <td class="time-cell">8:30</td>
+                <td class="program-cell comedy">
+                    <table class="program-details">
+                        <tr>
+                            <td class="program-title">Laugh Track</td>
+                        </tr>
+                        <tr>
+                            <td class="program-genre">Comedy Variety</td>
+                        </tr>
+                    </table>
+                </td>
+                <!-- Channel 8 still showing movie (rowspan continues) -->
+                <!-- Channel 11 still showing football (rowspan continues) -->
+            </tr>
+            
+            <!-- 9:00 PM Row -->
+            <tr>
+                <td class="time-cell">9:00</td>
+                <!-- Drama spanning 1 hour (2 cells) -->
+                <td class="program-cell drama" rowspan="2">
+                    <table class="program-details">
+                        <tr>
+                            <td class="program-title">Detective Stories</td>
+                        </tr>
+                        <tr>
+                            <td class="program-genre">Crime Drama</td>
+                        </tr>
+                        <tr>
+                            <td>(9:00 - 10:00 PM)</td>
+                        </tr>
+                    </table>
+                </td>
+                <td class="program-cell news">
+                    <table class="program-details">
+                        <tr>
+                            <td class="program-title">9 O'Clock News</td>
+                        </tr>
+                        <tr>
+                            <td class="program-genre">Evening Update</td>
+                        </tr>
+                    </table>
+                </td>
+                <td class="program-cell movie">
+                    <table class="program-details">
+                        <tr>
+                            <td class="program-title">Late Movie</td>
+                        </tr>
+                        <tr>
+                            <td class="program-genre">Classic Film</td>
+                        </tr>
+                    </table>
+                </td>
+                <td class="program-cell comedy">
+                    <table class="program-details">
+                        <tr>
+                            <td class="program-title">Comedy Central</td>
+                        </tr>
+                        <tr>
+                            <td class="program-genre">Stand-up Comedy</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            
+            <!-- 9:30 PM Row -->
+            <tr>
+                <td class="time-cell">9:30</td>
+                <!-- Channel 2 still showing Detective Stories (rowspan continues) -->
+                <td class="program-cell drama">
+                    <table class="program-details">
+                        <tr>
+                            <td class="program-title">Hospital Drama</td>
+                        </tr>
+                        <tr>
+                            <td class="program-genre">Medical Drama</td>
+                        </tr>
+                    </table>
+                </td>
+                <!-- Movie continues across 2 channels (colspan) -->
+                <td class="program-cell movie" colspan="2">
+                    <table class="program-details">
+                        <tr>
+                            <td class="program-title">Late Night Double Feature</td>
+                        </tr>
+                        <tr>
+                            <td class="program-genre">Classic Movies (Channels 8 & 11 Simulcast)</td>
+                        </tr>
+                        <tr>
+                            <td>(9:30 - 10:00 PM)</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <!-- Legend Table (demonstrates nested tables further) -->
+    <div style="margin-top: 30px; text-align: center;">
+        <h3>Program Categories</h3>
+        <table style="margin: 0 auto; border-collapse: collapse;">
+            <tr>
+                <td class="program-cell news" style="padding: 8px 16px; border: 1px solid #bdc3c7;">News</td>
+                <td class="program-cell comedy" style="padding: 8px 16px; border: 1px solid #bdc3c7;">Comedy</td>
+                <td class="program-cell drama" style="padding: 8px 16px; border: 1px solid #bdc3c7;">Drama</td>
+                <td class="program-cell sports" style="padding: 8px 16px; border: 1px solid #bdc3c7;">Sports</td>
+                <td class="program-cell movie" style="padding: 8px 16px; border: 1px solid #bdc3c7;">Movies</td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
